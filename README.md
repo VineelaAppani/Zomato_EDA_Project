@@ -15,14 +15,16 @@ Exploratory Data Analysis of a Zomato restaurant dataset using Python. The proje
 - Seaborn
 ## Dataset
 The CSV dataset contains 148 restaurant records and 7 columns:
-| Column | | Description|
-Restaurant Name	Restaurant name
-Online_Order	Online-order availability
-Book_Table	Table-booking availability
-Rate	Restaurant rating, originally in x/5 format
-Votes	Number of customer votes
-Approx_Cost(For Two People)	Approximate cost for two people
-Listed_In(Type)	Restaurant category
+
+| Column | Description |
+|---|---|
+| Restaurant Name | Restaurant name |
+| Online_Order | Online ordering availability |
+| Book_Table | Table booking availability |
+| Rate | Restaurant rating |
+| Votes | Number of customer votes |
+| Approx_Cost(For Two People) | Approximate cost for two people |
+| Listed_In(Type) | Restaurant category |
 
 
 The analysis is performed at the restaurant-record level.
@@ -55,8 +57,8 @@ The project investigates these questions using grouped summaries and visualizati
 - **Online ordering and ratings:** Records offering online ordering average 3.86 (median 3.9), compared with 3.49 (median 3.4) for records without it.
 - **Online ordering by type:** Dining has 77 records without online ordering and 33 with it.
 ## Conclusion
-****Dining is the largest restaurant category in the dataset and receives the highest total number of votes. Buffet has the highest average approximate cost for two, while the other category has the highest mean rating. Table booking is uncommon in this sample, and records offering online ordering have higher average ratings. These findings describe only the 148 records in the supplied dataset and should not be generalized to all Zomato restaurants.****
-----
+Dining is the largest restaurant category in the dataset and receives the highest total number of votes. Buffet has the highest average approximate cost for two, while the other category has the highest mean rating. Table booking is uncommon in this sample, and records offering online ordering have higher average ratings. These findings describe only the 148 records in the supplied dataset and should not be generalized to all Zomato restaurants.
 
+-------------------------
 ## Author
 Vineela Appani
