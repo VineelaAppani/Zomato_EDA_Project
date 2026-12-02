@@ -45,17 +45,17 @@ The project investigates these questions using grouped summaries and visualizati
 9. Do restaurants offering online ordering have higher ratings?
 10. Which restaurant types have more records without online ordering?
 ## Key Findings
-- **Restaurant category: Dining accounts for 110 of 148 records (74.3%) and has the highest total votes (20,363).**
-**- Table booking: Available in 8 records (5.4%); unavailable in 140 (94.6%).**
-**- Most-voted restaurants: Empire Restaurant leads with 4,884 votes, followed by Meghana Foods with 4,401. Onesta appears twice among the top five records.**
-**- Ratings and votes: They show a moderate positive correlation of approximately 0.49. This association does not imply causation.**
-**- Average rating by type: Other has the highest mean rating (3.91), followed by Buffet (3.84), Cafes (3.77), and Dining (3.57).**
-**- Overall ratings: The mean is 3.63, the median is 3.7, and the mode is 3.8. Ratings range from 2.6 to 4.6.**
-**- Approximate cost: Buffet has the highest average cost for two (671.43), followed by other (668.75), Cafes (545.65), and Dining (357.27).**
-**- Online ordering and ratings: Records offering online ordering average 3.86 (median 3.9), compared with 3.49 (median 3.4) for records without it.**
-**- Online ordering by type: Dining has 77 records without online ordering and 33 with it.**
+- **Restaurant category**: Dining accounts for 110 of 148 records (74.3%) and has the highest total votes (20,363).
+- **Table booking:** Available in 8 records (5.4%); unavailable in 140 (94.6%).
+- **Most-voted restaurants:** Empire Restaurant leads with 4,884 votes, followed by Meghana Foods with 4,401. Onesta appears twice among the top five records.
+- **Ratings and votes:** They show a moderate positive correlation of approximately 0.49. This association does not imply causation.
+- **Average rating by type:** Other has the highest mean rating (3.91), followed by Buffet (3.84), Cafes (3.77), and Dining (3.57).
+- **Overall ratings:** The mean is 3.63, the median is 3.7, and the mode is 3.8. Ratings range from 2.6 to 4.6.
+- **Approximate cost:** Buffet has the highest average cost for two (671.43), followed by other (668.75), Cafes (545.65), and Dining (357.27).
+- **Online ordering and ratings:** Records offering online ordering average 3.86 (median 3.9), compared with 3.49 (median 3.4) for records without it.
+- **Online ordering by type:** Dining has 77 records without online ordering and 33 with it.
 ## Conclusion
-Dining is the largest restaurant category in the dataset and receives the highest total number of votes. Buffet has the highest average approximate cost for two, while the other category has the highest mean rating. Table booking is uncommon in this sample, and records offering online ordering have higher average ratings. These findings describe only the 148 records in the supplied dataset and should not be generalized to all Zomato restaurants.
+****Dining is the largest restaurant category in the dataset and receives the highest total number of votes. Buffet has the highest average approximate cost for two, while the other category has the highest mean rating. Table booking is uncommon in this sample, and records offering online ordering have higher average ratings. These findings describe only the 148 records in the supplied dataset and should not be generalized to all Zomato restaurants.****
 ----
 
 ## Author
